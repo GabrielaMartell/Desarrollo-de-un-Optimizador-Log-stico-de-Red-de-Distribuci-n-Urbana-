@@ -1,0 +1,29 @@
+VALORES DE REFERENCIA (para verificar la ejecucion en MATLAB de scripts/experimento_completo.m)
+Obtenidos con una implementacion de referencia de los mismos algoritmos sobre los mismos CSV.
+Pequenas diferencias en el ultimo digito son normales.
+
+Modulo 1 - Minimos cuadrados
+  R2 de arcos: minimo = 0.9748, medio = 0.9849
+  Seleccion de armonicos H (RMSE res / RMSE com / cond(X'X)):
+    H=1 0.2891 0.1810 5.77
+    H=2 0.1213 0.1123 27.1
+    H=3 0.1107 0.0791 163
+    H=4 0.0706 0.0592 1.14e3
+    H=5 0.0612 0.0552 8.84e3   <- seleccionado
+    H=6 0.0591 0.0549 7.43e4
+
+Modulo 2 - Sistemas iterativos (t = 12:00, tol = 1e-10, x0 = 0)
+  cond(A) = 35.79 ; rho(TJ) = 0.9379 ; rho(TGS) = 0.8806 ; rho(TJ)^2 = 0.8796 ; w_opt = 1.4848
+  Jacobi 317 it. | Gauss-Seidel 166 it. | SOR 49 it.
+  Barrido de w: minimo 46 it. en w = 1.50
+
+Modulo 3 - Integracion (06:00-22:00)
+  Romberg (14 niveles) = 103382.2406 UE*min  ->  S/ 77,536.68 por dia
+  Error Simpson 1/3, n = 96: 6.2e-3 UE*min ; ordenes observados: 2, 4, 4, ~6
+
+Escenarios (costo diario S/)
+  E0 Base                        77,536.68
+  E1 Demanda +20%                96,543.46  (+24.5 %)
+  E2 Cierre Cercado-Yanahuara    80,769.48  (+4.2 %)
+  E3 Nueva via C.Colorado-Sachaca 74,438.54 (-4.0 %)
+  E4 Demanda +20% + nueva via    92,641.26  (+19.5 %)

@@ -1,0 +1,15 @@
+id,nombre,x_km,y_km,tipo,demanda_base
+1,CD Parque Industrial,1.0,0.0,D,0
+2,Cercado,-1.0,2.2,C,60
+3,Yanahuara,-2.8,3.2,R,35
+4,Cayma,-2.5,5.5,R,45
+5,Cerro Colorado,-5.0,6.5,R,55
+6,Alto Selva Alegre,0.5,4.8,R,40
+7,Miraflores,1.5,3.0,R,38
+8,Mariano Melgar,3.0,2.2,R,42
+9,Paucarpata,3.5,-0.5,R,50
+10,J.L. Bustamante y Rivero,0.8,-2.2,C,48
+11,Socabaya,0.5,-4.8,R,44
+12,Jacobo Hunter,-2.2,-3.5,R,36
+13,Sachaca,-3.5,-0.8,R,28
+14,Tiabaya,-5.5,-2.5,R,22
